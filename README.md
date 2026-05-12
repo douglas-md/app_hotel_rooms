@@ -25,12 +25,14 @@ O sistema adapta-se automaticamente ao tamanho da tela:
 
 ## 📂 Estrutura de Pastas
 
+```text
 lib/
  ├── components/           # Widgets de UI (Cards e Seções)
  ├── models/
  │    └── entities/        # Classes de dados e Enums
  ├── repositories/         # Fonte de dados estática (Mock)
  └── pages/                # Telas principais da aplicação
+ ```
 
 🚀 Como Executar o Projeto
 
