@@ -34,7 +34,7 @@ lib/
  └── pages/                # Telas principais da aplicação
  ```
 
-🚀 Como Executar o Projeto
+## 🚀 Como Executar o Projeto
 
 1. Pré-requisitos: Ter o Flutter instalado em sua máquina.
 
@@ -50,7 +50,7 @@ flutter pub get
 
 flutter run
 
-🧠 Lógica de Negócio Destacada
+## 🧠 Lógica de Negócio Destacada
 
 A função principal de movimentação (_moverQuarto) garante a integridade dos dados ao realizar o sorteio do hóspede apenas quando o status é alterado para occupied:
 
@@ -61,6 +61,6 @@ if (novoStatus == HotelRoomStatus.occupied) {
   quarto.guestName = null; // Limpa os dados no Check-out
 }
 
-📄 Estudo de Caso
+## 📄 Estudo de Caso
 
 Este projeto faz parte de um estudo sobre interações complexas em Flutter, focando em como facilitar a experiência do usuário (UX) em sistemas administrativos de alta rotatividade.
