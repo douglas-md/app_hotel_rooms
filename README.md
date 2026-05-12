@@ -53,13 +53,14 @@ flutter run
 ## 🧠 Lógica de Negócio Destacada
 
 A função principal de movimentação (_moverQuarto) garante a integridade dos dados ao realizar o sorteio do hóspede apenas quando o status é alterado para occupied:
-
+```
 if (novoStatus == HotelRoomStatus.occupied) {
   final random = Random();
   quarto.guestName = guestNamesMock[random.nextInt(guestNamesMock.length)];
 } else {
   quarto.guestName = null; // Limpa os dados no Check-out
 }
+```
 
 ## 📄 Estudo de Caso
 
